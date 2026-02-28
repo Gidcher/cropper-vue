@@ -1,0 +1,32 @@
+body {
+  color: var(--color-white);
+  background-color: var(--color-black);
+  font-family: "Calibri", sans-serif;
+  font-size: 1rem;
+}
+
+.section {
+  padding-inline: var(--padding-X);
+  padding-block: var(--padding-Y);
+}
+
+.button {
+  display: inline-block;
+  color: inherit;
+  background-color: var(--color-dark-gray);
+  border: var(--border);
+  border-radius: 1rem;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  &:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+}
+
+

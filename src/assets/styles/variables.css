@@ -1,0 +1,12 @@
+:root {
+  --color-white: #ffffff;
+  --color-black: #282828;
+  --color-gray: #ececec;
+  --color-dark-gray: #595959;
+
+  --padding-X: 1rem;
+  --padding-Y: 1rem;
+
+  --border: 2px solid var(--color-gray);
+  --border-dashed: 2px dashed var(--color-gray);
+}
